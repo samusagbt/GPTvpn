@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">GPT VPN</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="ad_title">Sponsored experience</string>
+    <string name="ad_body">Exclusive offer tailored for private browsing. This mandatory message helps keep the app free.</string>
+    <string name="settings">Settings</string>
+    <string name="about">About</string>
+    <string name="support_links">Support links</string>
+    <string name="privacy_note">No personal data is collected. Connections stay device-side.</string>
+</resources>
